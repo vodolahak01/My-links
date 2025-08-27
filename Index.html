@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мої соцмережі</title>
+  <!-- Іконки Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Ефект світіння */
+    body::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at center, rgba(255,0,150,0.2), transparent 70%),
+                  radial-gradient(circle at bottom right, rgba(0,200,255,0.2), transparent 70%),
+                  radial-gradient(circle at top left, rgba(0,255,150,0.2), transparent 70%);
+      animation: rotate 20s linear infinite;
+      z-index: 0;
+    }
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    h1 {
+      margin-bottom: 40px;
+      font-size: 28px;
+      z-index: 1;
+      position: relative;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 15px auto;
+      padding: 15px;
+      width: 260px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+      transition: 0.3s;
+      position: relative;
+      z-index: 1;
+    }
+    .instagram { background: linear-gradient(45deg, #feda75, #d62976, #962fbf, #4f5bd5); }
+    .tiktok { background: #000; border: 2px solid #25F4EE; }
+    .youtube { background: #FF0000; }
+    .telegram { background: #0088cc; }
+    .email { background: #444; }
+    .link:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+    .link i {
+      font-size: 22px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Мої соцмережі</h1>
+
+  <a class="link instagram" href="https://instagram.com/vodolaha_official" target="_blank">
+    <i class="fab fa-instagram"></i> Instagram
+  </a>
+
+  <a class="link tiktok" href="https://tiktok.com/@yourname" target="_blank">
+    <i class="fab fa-tiktok"></i> TikTok
+  </a>
+
+  <a class="link youtube" href="https://youtube.com/yourchannel" target="_blank">
+    <i class="fab fa-youtube"></i> YouTube
+  </a>
+
+  <a class="link telegram" href="https://t.me/vodolaga_k_01" target="_blank">
+    <i class="fab fa-telegram"></i> Telegram
+  </a>
+
+  <a class="link email" href="mailto:vodolaha.k.01@gmail.com">
+    <i class="fas fa-envelope"></i> Email
+  </a>
+
+</body>
+</html>
